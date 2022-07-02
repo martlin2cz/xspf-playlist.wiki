@@ -17,3 +17,6 @@ Closes #2 (nullable vs. non-nullable converters).
 
 # Version 3.0.1
 Created the wiki page (several chapters removed from the project README file)
+
+# Version 3.0.2
+Removed leftover `XSPFLink` class.
